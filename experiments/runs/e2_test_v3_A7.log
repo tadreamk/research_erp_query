@@ -1,0 +1,31 @@
+e2_test_v3_A7: 240 items to do (0 already done), sandbox 7d00bb214d961f3d
+  10/240  pass 0  spent 0.00 USD  5s
+  20/240  pass 0  spent 0.00 USD  9s
+  30/240  pass 0  spent 0.00 USD  12s
+  40/240  pass 0  spent 0.00 USD  16s
+e2_test_v3_A7: 240 items to do (0 already done), sandbox 7d00bb214d961f3d
+  10/240  pass 10  spent 0.13 USD  15s
+  20/240  pass 18  spent 0.32 USD  28s
+  30/240  pass 28  spent 0.47 USD  39s
+  40/240  pass 38  spent 0.62 USD  54s
+  50/240  pass 46  spent 0.83 USD  70s
+  60/240  pass 55  spent 1.10 USD  85s
+  70/240  pass 65  spent 1.37 USD  110s
+  80/240  pass 74  spent 1.69 USD  130s
+  90/240  pass 84  spent 1.97 USD  152s
+  100/240  pass 94  spent 2.29 USD  171s
+  110/240  pass 104  spent 2.52 USD  187s
+  120/240  pass 114  spent 2.79 USD  205s
+  130/240  pass 124  spent 3.03 USD  219s
+  140/240  pass 134  spent 3.30 USD  241s
+  150/240  pass 143  spent 3.69 USD  270s
+  160/240  pass 152  spent 4.17 USD  299s
+  170/240  pass 162  spent 4.44 USD  315s
+  180/240  pass 172  spent 4.65 USD  331s
+  190/240  pass 181  spent 4.85 USD  344s
+  200/240  pass 191  spent 5.08 USD  361s
+  210/240  pass 201  spent 5.31 USD  380s
+  220/240  pass 211  spent 5.60 USD  404s
+  230/240  pass 221  spent 5.89 USD  425s
+  240/240  pass 229  spent 6.24 USD  448s
+done: /Users/alan/Documents/research/erp/docs/experiments/runs/e2_test_v3_A7/calls.jsonl

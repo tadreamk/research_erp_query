@@ -1,0 +1,11 @@
+v1: train 86.2%, val 81.7%; best val v1 81.7%
+v2: train 93.3%, val 84.7%; best val v2 84.7%
+v3: train 97.1%, val 85.3%; best val v3 85.3%
+v4: train 97.1%, val 87.5%; best val v4 87.5%
+v5: train 97.1%, val 87.5%; best val v4 87.5%
+v6: train 96.2%, val 88.3%; best val v6 88.3%
+v7: train 98.3%, val 91.1%; best val v7 91.1%
+v8: train 98.8%, val 90.8%; best val v7 91.1%
+v9: train 99.2%, val 91.1%; best val v7 91.1%
+v10: train 99.2%, val 90.0%; best val v7 91.1%
+stopped after v10; v* = v7 (val 91.1%, train 98.3%), installed as docs/experiments/scripts/prompts/e1f_system_prompt.md

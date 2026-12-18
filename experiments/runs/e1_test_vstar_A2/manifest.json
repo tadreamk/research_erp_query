@@ -1,0 +1,29 @@
+{
+ "experiment": "E1",
+ "run": "e1_test_vstar_A2",
+ "mode": "llm",
+ "split": "test",
+ "n_items": 240,
+ "configs": {
+  "A2": {
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "index": 24.6,
+   "price_in": 0.1,
+   "price_out": 0.5,
+   "route": "claude_cli"
+  }
+ },
+ "reps": 1,
+ "git_commit": "d7e68fb",
+ "system_prompt_sha": "5d3471ce4312",
+ "template": "docs/experiments/runs/e1_opt/v_star.md",
+ "schema_sha": "4e555c06fc33",
+ "schema_descriptions": true,
+ "sandbox_fingerprint": "7d00bb214d961f3d",
+ "claude_auth": "login",
+ "started": "2026-12-15T13:28:13",
+ "finished": "2026-12-15T13:35:44",
+ "sandbox_fingerprint_end": "7d00bb214d961f3d",
+ "spent_usd": 0.3025
+}

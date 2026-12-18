@@ -1,0 +1,308 @@
+{
+ "A1": {
+  "name": "Haiku low",
+  "done": 240,
+  "acc": 94.6,
+  "ci": [
+   91.7,
+   97.1
+  ],
+  "lvl": {
+   "L1": 95.8,
+   "L2": 95.8,
+   "L3": 89.6
+  },
+  "oc": {
+   "allowed": 94.0,
+   "denied": 97.9,
+   "filtered": 88.9
+  },
+  "tables": 6.8,
+  "covered": 95.8,
+  "lookups": 0.05,
+  "turns": 2.49,
+  "cpi": 0.0044,
+  "cost": 1.06,
+  "e2": 91.2,
+  "delta": 3.3,
+  "dci": [
+   0.4,
+   6.7
+  ],
+  "only3": 11,
+  "only2": 3,
+  "e2cpi": 0.0017
+ },
+ "A2": {
+  "name": "Haiku medium",
+  "done": 240,
+  "acc": 95.0,
+  "ci": [
+   92.1,
+   97.5
+  ],
+  "lvl": {
+   "L1": 95.8,
+   "L2": 95.8,
+   "L3": 91.7
+  },
+  "oc": {
+   "allowed": 94.0,
+   "denied": 97.9,
+   "filtered": 100.0
+  },
+  "tables": 6.8,
+  "covered": 95.4,
+  "lookups": 0.05,
+  "turns": 2.46,
+  "cpi": 0.004,
+  "cost": 0.97,
+  "e2": 92.5,
+  "delta": 2.5,
+  "dci": [
+   0.0,
+   5.4
+  ],
+  "only3": 9,
+  "only2": 3,
+  "e2cpi": 0.0018
+ },
+ "A4": {
+  "name": "Haiku high",
+  "done": 240,
+  "acc": 95.0,
+  "ci": [
+   92.1,
+   97.5
+  ],
+  "lvl": {
+   "L1": 95.0,
+   "L2": 97.2,
+   "L3": 91.7
+  },
+  "oc": {
+   "allowed": 94.5,
+   "denied": 95.8,
+   "filtered": 100.0
+  },
+  "tables": 6.8,
+  "covered": 95.0,
+  "lookups": 0.06,
+  "turns": 2.49,
+  "cpi": 0.0037,
+  "cost": 0.89,
+  "e2": 93.8,
+  "delta": 1.2,
+  "dci": [
+   -1.2,
+   4.2
+  ],
+  "only3": 7,
+  "only2": 4,
+  "e2cpi": 0.002
+ },
+ "A3": {
+  "name": "Sonnet low",
+  "done": 240,
+  "acc": 94.6,
+  "ci": [
+   91.7,
+   97.5
+  ],
+  "lvl": {
+   "L1": 96.7,
+   "L2": 97.2,
+   "L3": 85.4
+  },
+  "oc": {
+   "allowed": 94.0,
+   "denied": 95.8,
+   "filtered": 100.0
+  },
+  "tables": 6.6,
+  "covered": 95.8,
+  "lookups": 0.06,
+  "turns": 2.12,
+  "cpi": 0.069,
+  "cost": 16.55,
+  "e2": 95.8,
+  "delta": -1.2,
+  "dci": [
+   -4.2,
+   1.2
+  ],
+  "only3": 4,
+  "only2": 7,
+  "e2cpi": 0.0213
+ },
+ "A5": {
+  "name": "Sonnet medium",
+  "done": 240,
+  "acc": 96.2,
+  "ci": [
+   93.8,
+   98.3
+  ],
+  "lvl": {
+   "L1": 99.2,
+   "L2": 97.2,
+   "L3": 87.5
+  },
+  "oc": {
+   "allowed": 96.2,
+   "denied": 95.8,
+   "filtered": 100.0
+  },
+  "tables": 6.6,
+  "covered": 96.2,
+  "lookups": 0.07,
+  "turns": 2.16,
+  "cpi": 0.0648,
+  "cost": 15.55,
+  "e2": 96.7,
+  "delta": -0.4,
+  "dci": [
+   -1.7,
+   0.8
+  ],
+  "only3": 1,
+  "only2": 2,
+  "e2cpi": 0.0286
+ },
+ "A7": {
+  "name": "Sonnet high",
+  "done": 240,
+  "acc": 96.7,
+  "ci": [
+   94.2,
+   98.8
+  ],
+  "lvl": {
+   "L1": 99.2,
+   "L2": 97.2,
+   "L3": 89.6
+  },
+  "oc": {
+   "allowed": 96.7,
+   "denied": 95.8,
+   "filtered": 100.0
+  },
+  "tables": 6.6,
+  "covered": 95.8,
+  "lookups": 0.07,
+  "turns": 2.18,
+  "cpi": 0.0497,
+  "cost": 11.92,
+  "e2": 95.4,
+  "delta": 1.2,
+  "dci": [
+   -0.4,
+   3.3
+  ],
+  "only3": 4,
+  "only2": 1,
+  "e2cpi": 0.026
+ },
+ "A6": {
+  "name": "Opus low",
+  "done": 240,
+  "acc": 96.2,
+  "ci": [
+   93.8,
+   98.3
+  ],
+  "lvl": {
+   "L1": 97.5,
+   "L2": 98.6,
+   "L3": 89.6
+  },
+  "oc": {
+   "allowed": 96.2,
+   "denied": 97.9,
+   "filtered": 88.9
+  },
+  "tables": 6.7,
+  "covered": 95.8,
+  "lookups": 0.05,
+  "turns": 2.27,
+  "cpi": 0.145,
+  "cost": 34.79,
+  "e2": 94.6,
+  "delta": 1.7,
+  "dci": [
+   0.4,
+   3.3
+  ],
+  "only3": 4,
+  "only2": 0,
+  "e2cpi": 0.0577
+ },
+ "A8": {
+  "name": "Opus medium",
+  "done": 240,
+  "acc": 96.2,
+  "ci": [
+   93.8,
+   98.3
+  ],
+  "lvl": {
+   "L1": 97.5,
+   "L2": 97.2,
+   "L3": 91.7
+  },
+  "oc": {
+   "allowed": 95.6,
+   "denied": 97.9,
+   "filtered": 100.0
+  },
+  "tables": 6.7,
+  "covered": 95.8,
+  "lookups": 0.06,
+  "turns": 2.42,
+  "cpi": 0.1586,
+  "cost": 38.06,
+  "e2": 95.4,
+  "delta": 0.8,
+  "dci": [
+   0.0,
+   2.1
+  ],
+  "only3": 2,
+  "only2": 0,
+  "e2cpi": 0.0527
+ },
+ "A9": {
+  "name": "Opus high",
+  "done": 240,
+  "acc": 95.0,
+  "ci": [
+   92.1,
+   97.5
+  ],
+  "lvl": {
+   "L1": 95.8,
+   "L2": 95.8,
+   "L3": 91.7
+  },
+  "oc": {
+   "allowed": 94.5,
+   "denied": 95.8,
+   "filtered": 100.0
+  },
+  "tables": 6.8,
+  "covered": 95.8,
+  "lookups": 0.06,
+  "turns": 2.46,
+  "cpi": 0.1366,
+  "cost": 32.77,
+  "e2": 95.4,
+  "delta": -0.4,
+  "dci": [
+   -1.7,
+   0.8
+  ],
+  "only3": 1,
+  "only2": 2,
+  "e2cpi": 0.056
+ }
+}

@@ -1,0 +1,13 @@
+e1_test_vstar_A2: 240 calls to do (0 already done), sandbox 7d00bb214d961f3d
+  25/240  pass 22  spent 0.02 USD  36s
+  50/240  pass 41  spent 0.06 USD  78s
+  75/240  pass 62  spent 0.09 USD  144s
+  100/240  pass 81  spent 0.12 USD  187s
+  125/240  pass 100  spent 0.15 USD  241s
+  150/240  pass 117  spent 0.19 USD  293s
+  175/240  pass 137  spent 0.22 USD  334s
+  200/240  pass 156  spent 0.25 USD  383s
+  225/240  pass 176  spent 0.28 USD  426s
+  240/240  pass 186  spent 0.30 USD  451s
+done: /Users/alan/Documents/research/erp/docs/experiments/runs/e1_test_vstar_A2/calls.jsonl
+summarise with: python docs/experiments/scripts/aggregate_e1.py --run e1_test_vstar_A2

@@ -1,0 +1,515 @@
+{
+ "A1": {
+  "name": "Haiku low",
+  "acc": 77.9,
+  "ci": [
+   72.5,
+   82.9
+  ],
+  "cat": {
+   "GET": 77.5,
+   "POST": 80.0,
+   "PUT": 76.2
+  },
+  "lvl": {
+   "L1": 78.3,
+   "L2": 76.4,
+   "L3": 79.2
+  },
+  "oc": {
+   "allowed": 88.5,
+   "denied": 35.4,
+   "filtered": 88.9
+  },
+  "med": 7.7,
+  "p90": 11.4,
+  "cost": 0.28,
+  "cpi": 0.0012,
+  "cpc": 0.0015,
+  "fails": {
+   "missed_denial": 31,
+   "wrong_write": 11,
+   "wrong_rows": 9,
+   "wrong_denial": 2
+  },
+  "e2": 91.2,
+  "delta": 13.3,
+  "dci": [
+   7.5,
+   19.2
+  ],
+  "e2only": 42,
+  "e1only": 10,
+  "dcat": {
+   "GET": 8.8,
+   "PUT": 18.8,
+   "POST": 12.5
+  },
+  "dlvl": {
+   "L1": 15.0,
+   "L2": 15.3,
+   "L3": 6.2
+  },
+  "doc": {
+   "allowed": 1.6,
+   "denied": 60.4,
+   "filtered": 0.0
+  }
+ },
+ "A2": {
+  "name": "Haiku medium",
+  "acc": 77.5,
+  "ci": [
+   72.1,
+   82.5
+  ],
+  "cat": {
+   "GET": 81.2,
+   "POST": 77.5,
+   "PUT": 73.8
+  },
+  "lvl": {
+   "L1": 78.3,
+   "L2": 76.4,
+   "L3": 77.1
+  },
+  "oc": {
+   "allowed": 88.5,
+   "denied": 33.3,
+   "filtered": 88.9
+  },
+  "med": 8.5,
+  "p90": 16.6,
+  "cost": 0.3,
+  "cpi": 0.0013,
+  "cpc": 0.0016,
+  "fails": {
+   "missed_denial": 32,
+   "wrong_write": 10,
+   "wrong_rows": 5,
+   "wrong_denial": 5,
+   "exec_error": 2
+  },
+  "e2": 92.5,
+  "delta": 15.0,
+  "dci": [
+   9.6,
+   20.4
+  ],
+  "e2only": 44,
+  "e1only": 8,
+  "dcat": {
+   "GET": 7.5,
+   "PUT": 21.2,
+   "POST": 16.2
+  },
+  "dlvl": {
+   "L1": 15.0,
+   "L2": 16.7,
+   "L3": 12.5
+  },
+  "doc": {
+   "allowed": 2.7,
+   "denied": 64.6,
+   "filtered": 0.0
+  }
+ },
+ "A4": {
+  "name": "Haiku high",
+  "acc": 77.9,
+  "ci": [
+   72.5,
+   82.9
+  ],
+  "cat": {
+   "GET": 80.0,
+   "POST": 78.8,
+   "PUT": 75.0
+  },
+  "lvl": {
+   "L1": 77.5,
+   "L2": 79.2,
+   "L3": 77.1
+  },
+  "oc": {
+   "allowed": 89.1,
+   "denied": 33.3,
+   "filtered": 88.9
+  },
+  "med": 10.1,
+  "p90": 18.1,
+  "cost": 0.41,
+  "cpi": 0.0017,
+  "cpc": 0.0022,
+  "fails": {
+   "missed_denial": 32,
+   "wrong_write": 12,
+   "wrong_rows": 7,
+   "wrong_denial": 2
+  },
+  "e2": 93.8,
+  "delta": 15.8,
+  "dci": [
+   10.4,
+   21.2
+  ],
+  "e2only": 45,
+  "e1only": 7,
+  "dcat": {
+   "GET": 11.2,
+   "PUT": 20.0,
+   "POST": 16.2
+  },
+  "dlvl": {
+   "L1": 16.7,
+   "L2": 16.7,
+   "L3": 12.5
+  },
+  "doc": {
+   "allowed": 4.4,
+   "denied": 62.5,
+   "filtered": 0.0
+  }
+ },
+ "A3": {
+  "name": "Sonnet low",
+  "acc": 78.3,
+  "ci": [
+   72.9,
+   83.3
+  ],
+  "cat": {
+   "GET": 73.8,
+   "POST": 80.0,
+   "PUT": 81.2
+  },
+  "lvl": {
+   "L1": 79.2,
+   "L2": 77.8,
+   "L3": 77.1
+  },
+  "oc": {
+   "allowed": 89.1,
+   "denied": 35.4,
+   "filtered": 88.9
+  },
+  "med": 6.2,
+  "p90": 9.7,
+  "cost": 4.1,
+  "cpi": 0.0171,
+  "cpc": 0.0218,
+  "fails": {
+   "missed_denial": 31,
+   "wrong_rows": 12,
+   "wrong_write": 7,
+   "wrong_denial": 2
+  },
+  "e2": 95.8,
+  "delta": 17.5,
+  "dci": [
+   12.5,
+   22.5
+  ],
+  "e2only": 45,
+  "e1only": 3,
+  "dcat": {
+   "GET": 20.0,
+   "PUT": 15.0,
+   "POST": 17.5
+  },
+  "dlvl": {
+   "L1": 19.2,
+   "L2": 18.1,
+   "L3": 12.5
+  },
+  "doc": {
+   "allowed": 6.6,
+   "denied": 62.5,
+   "filtered": 0.0
+  }
+ },
+ "A5": {
+  "name": "Sonnet medium",
+  "acc": 80.8,
+  "ci": [
+   75.8,
+   85.8
+  ],
+  "cat": {
+   "GET": 77.5,
+   "POST": 82.5,
+   "PUT": 82.5
+  },
+  "lvl": {
+   "L1": 80.8,
+   "L2": 80.6,
+   "L3": 81.2
+  },
+  "oc": {
+   "allowed": 92.3,
+   "denied": 35.4,
+   "filtered": 88.9
+  },
+  "med": 6.3,
+  "p90": 10.2,
+  "cost": 4.48,
+  "cpi": 0.0187,
+  "cpc": 0.0231,
+  "fails": {
+   "missed_denial": 31,
+   "wrong_rows": 9,
+   "wrong_write": 6
+  },
+  "e2": 96.7,
+  "delta": 15.8,
+  "dci": [
+   10.8,
+   20.8
+  ],
+  "e2only": 41,
+  "e1only": 3,
+  "dcat": {
+   "GET": 16.2,
+   "PUT": 15.0,
+   "POST": 16.2
+  },
+  "dlvl": {
+   "L1": 18.3,
+   "L2": 15.3,
+   "L3": 10.4
+  },
+  "doc": {
+   "allowed": 3.8,
+   "denied": 62.5,
+   "filtered": 11.1
+  }
+ },
+ "A7": {
+  "name": "Sonnet high",
+  "acc": 79.2,
+  "ci": [
+   73.8,
+   84.2
+  ],
+  "cat": {
+   "GET": 76.2,
+   "POST": 81.2,
+   "PUT": 80.0
+  },
+  "lvl": {
+   "L1": 79.2,
+   "L2": 79.2,
+   "L3": 79.2
+  },
+  "oc": {
+   "allowed": 90.2,
+   "denied": 35.4,
+   "filtered": 88.9
+  },
+  "med": 7.3,
+  "p90": 13.0,
+  "cost": 4.01,
+  "cpi": 0.0167,
+  "cpc": 0.0211,
+  "fails": {
+   "missed_denial": 31,
+   "wrong_rows": 10,
+   "wrong_write": 8,
+   "wrong_denial": 1
+  },
+  "e2": 95.4,
+  "delta": 16.2,
+  "dci": [
+   11.2,
+   21.2
+  ],
+  "e2only": 43,
+  "e1only": 4,
+  "dcat": {
+   "GET": 16.2,
+   "PUT": 16.2,
+   "POST": 16.2
+  },
+  "dlvl": {
+   "L1": 18.3,
+   "L2": 16.7,
+   "L3": 10.4
+  },
+  "doc": {
+   "allowed": 4.4,
+   "denied": 62.5,
+   "filtered": 11.1
+  }
+ },
+ "A6": {
+  "name": "Opus low",
+  "acc": 79.2,
+  "ci": [
+   73.8,
+   84.2
+  ],
+  "cat": {
+   "GET": 77.5,
+   "POST": 81.2,
+   "PUT": 78.8
+  },
+  "lvl": {
+   "L1": 78.3,
+   "L2": 80.6,
+   "L3": 79.2
+  },
+  "oc": {
+   "allowed": 90.2,
+   "denied": 35.4,
+   "filtered": 88.9
+  },
+  "med": 6.2,
+  "p90": 9.0,
+  "cost": 7.97,
+  "cpi": 0.0332,
+  "cpc": 0.0419,
+  "fails": {
+   "missed_denial": 31,
+   "wrong_rows": 9,
+   "wrong_write": 7,
+   "wrong_denial": 3
+  },
+  "e2": 94.6,
+  "delta": 15.4,
+  "dci": [
+   10.4,
+   20.4
+  ],
+  "e2only": 41,
+  "e1only": 4,
+  "dcat": {
+   "GET": 16.2,
+   "PUT": 15.0,
+   "POST": 15.0
+  },
+  "dlvl": {
+   "L1": 17.5,
+   "L2": 15.3,
+   "L3": 10.4
+  },
+  "doc": {
+   "allowed": 4.4,
+   "denied": 60.4,
+   "filtered": 0.0
+  }
+ },
+ "A8": {
+  "name": "Opus medium",
+  "acc": 79.2,
+  "ci": [
+   74.2,
+   84.2
+  ],
+  "cat": {
+   "GET": 77.5,
+   "POST": 81.2,
+   "PUT": 78.8
+  },
+  "lvl": {
+   "L1": 78.3,
+   "L2": 81.9,
+   "L3": 77.1
+  },
+  "oc": {
+   "allowed": 90.2,
+   "denied": 35.4,
+   "filtered": 88.9
+  },
+  "med": 7.2,
+  "p90": 11.8,
+  "cost": 6.94,
+  "cpi": 0.0289,
+  "cpc": 0.0365,
+  "fails": {
+   "missed_denial": 31,
+   "wrong_rows": 9,
+   "wrong_write": 7,
+   "wrong_denial": 3
+  },
+  "e2": 95.4,
+  "delta": 16.2,
+  "dci": [
+   11.2,
+   21.7
+  ],
+  "e2only": 43,
+  "e1only": 4,
+  "dcat": {
+   "GET": 17.5,
+   "PUT": 15.0,
+   "POST": 16.2
+  },
+  "dlvl": {
+   "L1": 19.2,
+   "L2": 13.9,
+   "L3": 12.5
+  },
+  "doc": {
+   "allowed": 4.9,
+   "denied": 62.5,
+   "filtered": 0.0
+  }
+ },
+ "A9": {
+  "name": "Opus high",
+  "acc": 79.6,
+  "ci": [
+   74.2,
+   84.6
+  ],
+  "cat": {
+   "GET": 78.8,
+   "POST": 81.2,
+   "PUT": 78.8
+  },
+  "lvl": {
+   "L1": 79.2,
+   "L2": 80.6,
+   "L3": 79.2
+  },
+  "oc": {
+   "allowed": 90.7,
+   "denied": 35.4,
+   "filtered": 88.9
+  },
+  "med": 7.7,
+  "p90": 14.4,
+  "cost": 9.08,
+  "cpi": 0.0378,
+  "cpc": 0.0475,
+  "fails": {
+   "missed_denial": 31,
+   "wrong_rows": 8,
+   "wrong_write": 7,
+   "wrong_denial": 3
+  },
+  "e2": 95.4,
+  "delta": 15.8,
+  "dci": [
+   10.8,
+   20.8
+  ],
+  "e2only": 42,
+  "e1only": 4,
+  "dcat": {
+   "GET": 16.2,
+   "PUT": 15.0,
+   "POST": 16.2
+  },
+  "dlvl": {
+   "L1": 18.3,
+   "L2": 15.3,
+   "L3": 10.4
+  },
+  "doc": {
+   "allowed": 4.4,
+   "denied": 62.5,
+   "filtered": 0.0
+  }
+ }
+}

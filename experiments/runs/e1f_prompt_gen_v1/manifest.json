@@ -1,0 +1,8 @@
+{
+ "run": "e1f_prompt_gen_v1",
+ "config": "A9",
+ "train_samples": 240,
+ "instruction_sha": "5db254458497",
+ "template_sha": "cb135582de71",
+ "time": "2026-12-16T10:19:31"
+}

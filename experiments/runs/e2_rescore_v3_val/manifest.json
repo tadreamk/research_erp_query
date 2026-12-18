@@ -1,0 +1,30 @@
+{
+ "experiment": "E2",
+ "run": "e2_rescore_v3_val",
+ "mode": "llm",
+ "split": "val",
+ "n_items": 120,
+ "configs": {
+  "A1": {
+   "model": "claude-haiku-5-5",
+   "effort": "low",
+   "index": 18.6,
+   "price_in": 0.1,
+   "price_out": 0.5,
+   "route": "claude_cli"
+  }
+ },
+ "reps": 3,
+ "git_commit": "a7565d0",
+ "template": "docs/experiments/runs/e2_opt/v3.md",
+ "system_prompt_sha": "714ac3ee5ac8",
+ "schema_sha": "4e555c06fc33",
+ "max_turns": 12,
+ "max_rows": 50,
+ "max_chars": 4000,
+ "sandbox_fingerprint": "7d00bb214d961f3d",
+ "started": "2026-12-14T23:58:31",
+ "finished": "2026-12-15T00:10:21",
+ "sandbox_fingerprint_end": "7d00bb214d961f3d",
+ "spent_usd": 0.6339
+}

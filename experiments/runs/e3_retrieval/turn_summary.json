@@ -1,0 +1,86 @@
+{
+ "P0": {
+  "train|w0.7_D1|k=3": {
+   "once": 65.8,
+   "per_turn": 76.7,
+   "sent": 3.6
+  },
+  "train|w0.7_D1|k=5": {
+   "once": 73.8,
+   "per_turn": 84.2,
+   "sent": 6.1
+  },
+  "train|rrf_D2|k=3": {
+   "once": 63.7,
+   "per_turn": 71.7,
+   "sent": 3.8
+  },
+  "train|rrf_D2|k=5": {
+   "once": 71.2,
+   "per_turn": 77.1,
+   "sent": 6.5
+  },
+  "val|w0.7_D1|k=3": {
+   "once": 61.7,
+   "per_turn": 74.7,
+   "sent": 3.6
+  },
+  "val|w0.7_D1|k=5": {
+   "once": 75.8,
+   "per_turn": 85.0,
+   "sent": 6.3
+  },
+  "val|rrf_D2|k=3": {
+   "once": 60.0,
+   "per_turn": 71.4,
+   "sent": 3.8
+  },
+  "val|rrf_D2|k=5": {
+   "once": 70.0,
+   "per_turn": 77.8,
+   "sent": 6.6
+  }
+ },
+ "P2": {
+  "train|w0.7_D1|k=3": {
+   "once": 59.6,
+   "per_turn": 70.0,
+   "sent": 3.9
+  },
+  "train|w0.7_D1|k=5": {
+   "once": 66.2,
+   "per_turn": 77.5,
+   "sent": 6.5
+  },
+  "train|rrf_D2|k=3": {
+   "once": 58.8,
+   "per_turn": 69.6,
+   "sent": 4.0
+  },
+  "train|rrf_D2|k=5": {
+   "once": 65.4,
+   "per_turn": 74.2,
+   "sent": 6.8
+  },
+  "val|w0.7_D1|k=3": {
+   "once": 53.3,
+   "per_turn": 71.4,
+   "sent": 4.1
+  },
+  "val|w0.7_D1|k=5": {
+   "once": 62.5,
+   "per_turn": 77.5,
+   "sent": 6.7
+  },
+  "val|rrf_D2|k=3": {
+   "once": 52.5,
+   "per_turn": 69.2,
+   "sent": 4.1
+  },
+  "val|rrf_D2|k=5": {
+   "once": 59.2,
+   "per_turn": 74.4,
+   "sent": 7.0
+  }
+ }
+}

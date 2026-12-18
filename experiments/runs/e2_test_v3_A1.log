@@ -1,0 +1,34 @@
+e2_test_v3_A1: 240 items to do (0 already done), sandbox 7d00bb214d961f3d
+  10/240  pass 9  spent 0.01 USD  19s
+  20/240  pass 18  spent 0.03 USD  33s
+  30/240  pass 27  spent 0.03 USD  42s
+  40/240  pass 37  spent 0.05 USD  72s
+  50/240  pass 42  spent 0.07 USD  94s
+  60/240  pass 52  spent 0.09 USD  123s
+  70/240  pass 60  spent 0.11 USD  151s
+  80/240  pass 68  spent 0.13 USD  177s
+  90/240  pass 78  spent 0.15 USD  196s
+  100/240  pass 87  spent 0.16 USD  218s
+  110/240  pass 96  spent 0.18 USD  239s
+  120/240  pass 106  spent 0.19 USD  256s
+  130/240  pass 116  spent 0.20 USD  273s
+  140/240  pass 124  spent 0.22 USD  293s
+  150/240  pass 133  spent 0.24 USD  316s
+  160/240  pass 143  spent 0.27 USD  339s
+  170/240  pass 153  spent 0.28 USD  351s
+  180/240  pass 163  spent 0.29 USD  366s
+  190/240  pass 169  spent 0.30 USD  371s
+  200/240  pass 170  spent 0.30 USD  376s
+  210/240  pass 170  spent 0.30 USD  382s
+  220/240  pass 170  spent 0.30 USD  385s
+  230/240  pass 170  spent 0.30 USD  390s
+  240/240  pass 170  spent 0.30 USD  393s
+done: /Users/alan/Documents/research/erp/docs/experiments/runs/e2_test_v3_A1/calls.jsonl
+e2_test_v3_A1: 53 items to do (187 already done), sandbox 7d00bb214d961f3d
+  10/53  pass 9  spent 0.04 USD  17s
+  20/53  pass 19  spent 0.05 USD  33s
+  30/53  pass 29  spent 0.07 USD  48s
+  40/53  pass 39  spent 0.09 USD  72s
+  50/53  pass 47  spent 0.11 USD  91s
+  53/53  pass 49  spent 0.12 USD  102s
+done: /Users/alan/Documents/research/erp/docs/experiments/runs/e2_test_v3_A1/calls.jsonl

@@ -1,0 +1,35 @@
+{
+ "experiment": "E2",
+ "run": "e3_test_A3_A2",
+ "mode": "llm",
+ "split": "test",
+ "n_items": 240,
+ "configs": {
+  "A2": {
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "index": 24.6,
+   "price_in": 0.1,
+   "price_out": 0.5,
+   "route": "claude_cli"
+  }
+ },
+ "reps": 1,
+ "git_commit": "c37ed93",
+ "template": "/Users/alan/Documents/research/erp/docs/experiments/scripts/prompts/e2_system_prompt.md",
+ "system_prompt_sha": "9fa088270360",
+ "schema_sha": "4e555c06fc33",
+ "schema_mode": "per_turn_lookup",
+ "k": 5,
+ "pinned": [
+  "employees"
+ ],
+ "max_turns": 12,
+ "max_rows": 50,
+ "max_chars": 4000,
+ "sandbox_fingerprint": "7d00bb214d961f3d",
+ "started": "2026-12-15T19:46:40",
+ "finished": "2026-12-15T19:57:21",
+ "sandbox_fingerprint_end": "7d00bb214d961f3d",
+ "spent_usd": 0.968
+}

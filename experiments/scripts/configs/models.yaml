@@ -1,0 +1,38 @@
+# Model configurations (plan §7.1). Read 2026-12-08.
+# price_in / price_out: list price in USD per million tokens.
+# route: openrouter -> OpenRouter chat completions; claude_cli -> `claude -p`.
+# provider: OpenRouter provider tag to pin (allow_fallbacks = false); null = let OpenRouter route.
+# Pinned providers below are first-party where OpenRouter offers one, otherwise an fp8
+# endpoint (DeepInfra) — note their prices differ from the cheapest list price; the cost
+# actually charged is taken from usage.cost on every call.
+
+openrouter:
+  C1: {model: deepseek/deepseek-v4.1-flash-1017, effort: high,   index: 28.7, price_in: 0.02, price_out: 0.20, temperature: true,  provider: deepinfra/fp8}
+  C2: {model: anthropic/claude-haiku-5.5,        effort: high,   index: 30.0, price_in: 0.10, price_out: 0.50, temperature: false, provider: anthropic}
+  C3: {model: anthropic/claude-haiku-5.5,        effort: medium, index: 24.6, price_in: 0.10, price_out: 0.50, temperature: false, provider: anthropic}
+  C4: {model: openai/gpt-6-luna,                 effort: high,   index: 21.5, price_in: 0.10, price_out: 0.50, temperature: false, provider: openai}
+  C5: {model: openai/gpt-6-luna,                 effort: medium, index: 18.5, price_in: 0.10, price_out: 0.50, temperature: false, provider: openai}
+  C6: {model: mistralai/mistral-large-4-0,       effort: high,   index: 26.1, price_in: 0.70, price_out: 2.10, temperature: true,  provider: mistral/zdr}
+  C7: {model: mistralai/mistral-large-4-0,       effort: medium, index: 23.1, price_in: 0.70, price_out: 2.10, temperature: true,  provider: mistral/zdr}
+  C8: {model: deepseek/deepseek-v4-pro-0813,     effort: high,   index: 20.8, price_in: 0.30, price_out: 4.40, temperature: true,  provider: deepinfra/fp8}
+
+# Claude Code IDs. Do NOT use the `haiku` alias: it resolves to Haiku 4.5.
+# cache_read / cache_write_5m / cache_write_1h are multipliers on price_in (Anthropic pricing).
+claude_cli:
+  A1: {model: claude-haiku-5-5,  effort: low,    index: 18.6, price_in: 0.10, price_out: 0.50}
+  A2: {model: claude-haiku-5-5,  effort: medium, index: 24.6, price_in: 0.10, price_out: 0.50}
+  A3: {model: claude-sonnet-5-5, effort: low,    index: 25.6, price_in: 2.00, price_out: 10.00}
+  A4: {model: claude-haiku-5-5,  effort: high,   index: 30.0, price_in: 0.10, price_out: 0.50}
+  A5: {model: claude-sonnet-5-5, effort: medium, index: 30.9, price_in: 2.00, price_out: 10.00}
+  A6: {model: claude-opus-5-5,   effort: low,    index: 34.8, price_in: 4.00, price_out: 20.00}
+  A7: {model: claude-sonnet-5-5, effort: high,   index: 41.5, price_in: 2.00, price_out: 10.00}
+  A8: {model: claude-opus-5-5,   effort: medium, index: 48.3, price_in: 4.00, price_out: 20.00}
+  A9: {model: claude-opus-5-5,   effort: high,   index: 51.8, price_in: 4.00, price_out: 20.00}
+
+anthropic_cache_multipliers: {cache_read: 0.1, cache_write_5m: 1.25, cache_write_1h: 2.0}
+
+defaults:
+  max_tokens: 16000          # OpenRouter completion cap (reasoning + answer)
+  request_timeout_s: 240       # a hung claude -p call is retried after this; Haiku calls take 5-25 s, Opus high longer
+  retries: 3                 # on 429 / 5xx / timeout, with back-off; not counted as turns
+  claude_max_budget_usd: 0.50

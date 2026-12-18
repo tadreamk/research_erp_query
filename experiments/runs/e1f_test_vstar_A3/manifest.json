@@ -1,0 +1,30 @@
+{
+ "experiment": "E1",
+ "run": "e1f_test_vstar_A3",
+ "mode": "llm",
+ "split": "test",
+ "n_items": 240,
+ "configs": {
+  "A3": {
+   "model": "claude-sonnet-5-5",
+   "effort": "low",
+   "index": 25.6,
+   "price_in": 2.0,
+   "price_out": 10.0,
+   "route": "claude_cli"
+  }
+ },
+ "reps": 1,
+ "git_commit": "e02728f",
+ "system_prompt_sha": "87c9f9f29cd7",
+ "template": "docs/experiments/runs/e1f_opt/v_star.md",
+ "schema_sha": "4e555c06fc33",
+ "schema_descriptions": true,
+ "caller_facts": true,
+ "sandbox_fingerprint": "7d00bb214d961f3d",
+ "claude_auth": "login",
+ "started": "2026-12-16T12:21:45",
+ "finished": "2026-12-16T12:27:30",
+ "sandbox_fingerprint_end": "7d00bb214d961f3d",
+ "spent_usd": 3.1018
+}

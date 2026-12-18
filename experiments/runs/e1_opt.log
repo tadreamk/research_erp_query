@@ -1,0 +1,11 @@
+v1: train 71.2%, val 64.7%; best val v1 64.7%
+v2: train 78.3%, val 71.9%; best val v2 71.9%
+v3: train 82.5%, val 73.3%; best val v3 73.3%
+v4: train 87.5%, val 71.1%; best val v3 73.3%
+v5: train 90.4%, val 73.1%; best val v3 73.3%
+v6: train 92.5%, val 74.7%; best val v6 74.7%
+v7: train 89.6%, val 72.8%; best val v6 74.7%
+v8: train 92.1%, val 76.7%; best val v8 76.7%
+v9: train 92.5%, val 75.3%; best val v8 76.7%
+v10: train 91.7%, val 74.4%; best val v8 76.7%
+stopped after v10; v* = v8 (val 76.7%, train 92.1%), installed as prompts/e1_system_prompt.md
