@@ -28,7 +28,7 @@ released at [github.com/tadreamk/erp_benchmark](https://github.com/tadreamk/erp_
 
 ## Proposal: SQUIRE
 
-<p align="center"><img src="figures/paper_framework_overview_a.png" alt="Overview of SQUIRE" width="67%"></p>
+<p align="center"><img src="figures/paper_framework_overview_a.png" alt="Overview of SQUIRE" width="85%"></p>
 
 The agent receives the caller's identity facts and the schemas of the most relevant tables, then
 queries one table per step, re-retrieving schemas before each step, until it gives the final
@@ -36,7 +36,7 @@ answer. The system prompt comes from an automatic optimisation loop.
 
 ## Results
 
-<p align="center"><img src="figures/paper_fig_cost_accuracy.png" alt="Cost per request against test accuracy" width="67%"></p>
+<p align="center"><img src="figures/paper_fig_cost_accuracy.png" alt="Cost per request against test accuracy" width="85%"></p>
 
 Cost per request (log scale) against test accuracy for the single-shot baseline, SQUIRE without
 retrieval and SQUIRE, each with three Claude 5.5 models (Haiku, Sonnet, Opus) at three
